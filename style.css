@@ -1,0 +1,138 @@
+body {
+    font-family: Arial,  sans-serif;
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0d2566;
+    color: white;
+    padding: 20px 40px;
+}
+
+.logo {
+    font-size: 24;
+    font-weight: bold;
+}
+
+.links {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.links a:hover {
+    color: #93c5fd;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: white;    
+}
+.hero h1 {
+    font-size: 48px;
+    margin: 0 0 20px 0;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 0 0 30 px 0;
+    opacity: 0.9;
+}
+
+.hero button {
+    background: white;
+    color: #1e3a8a;
+    border: none;
+    padding: 16px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.hero button:hover {
+    background: #e0e7ff;
+}
+.cards {
+    display: flex;
+    gap: 30px;
+    padding: 80px 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 30px;
+    width: 280px;
+}
+.card h3 {
+    margin: 0 0 15px 0;
+    color: #1e3a8a;
+    font-size: 22px;
+}
+.card p {
+    margin: 0;
+    color: #555;
+    line-height: 1.6;
+}
+.contact {
+    text-align: center;
+    padding: 80px 20px;
+    background: #f8fafc;
+}
+.contact h2 {
+    font-size: 36px;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+
+}
+.contact p {
+    color: #555;
+    margin-bottom: 30px;
+}
+.contact from {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.contact input {
+    width: 300px;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+.contact input:focus {
+    border-color: #2563eb;
+}
+.contact button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 16px 40px;
+    font-size: 15px;
+    cursor: pointer;
+    width: 330px;
+    margin-top: 10px;
+}
+.contact button:hover{
+    background: #1e40af;
+}
+.footer {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+.footer p {
+    margin: 0;
+    opacity: 0.8;
+}
